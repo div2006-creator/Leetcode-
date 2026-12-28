@@ -12,6 +12,7 @@ class Solution {
                 diff[r + 1]--;
             }
         }
+
         int count = 0;
         int ans = 0;
         int cover = 0;
