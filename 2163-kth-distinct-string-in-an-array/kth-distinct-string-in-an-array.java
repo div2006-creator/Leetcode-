@@ -9,6 +9,7 @@ class Solution {
         for(int i = 0; i < arr.length; i++) {
             if(map.get(arr[i]) == 1) {
                 k--;
+
                 if(k == 0) {
                     return arr[i];
                 }
